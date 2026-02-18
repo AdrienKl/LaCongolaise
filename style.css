@@ -1,0 +1,125 @@
+/* --- CONFIGURATION GLOBALE --- */
+:root {
+    --primary: #ea580c;    /* Orange Congolais */
+    --gold: #c5a059;       /* Or élégant */
+    --dark: #121212;       /* Noir profond */
+    --cream: #fcfaf7;      /* Fond doux */
+    --stone: #57534e;      /* Texte secondaire */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- TYPOGRAPHIE --- */
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: -0.02em;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes revealUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: revealUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* --- SECTION HERO --- */
+.hero-video-overlay {
+    background: linear-gradient(
+        to bottom, 
+        rgba(0,0,0,0.7) 0%, 
+        rgba(0,0,0,0.2) 50%, 
+        rgba(18,18,18,1) 100%
+    );
+}
+
+.hero-title {
+    font-size: clamp(3rem, 10vw, 7rem);
+    line-height: 0.9;
+    font-weight: 700;
+}
+
+/* --- LE MENU (LA CARTE) --- */
+.menu-item {
+    position: relative;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    padding-left: 1rem;
+    background: rgba(234, 88, 12, 0.03);
+}
+
+.menu-item::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--primary);
+    transition: width 0.4s ease;
+}
+
+.menu-item:hover::after {
+    width: 100%;
+}
+
+/* --- BOUTONS --- */
+.btn-premium {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    box-shadow: 0 10px 20px rgba(234, 88, 12, 0.2);
+    transform: translateY(-2px);
+}
+
+/* --- EFFETS VISUELS --- */
+.map-container {
+    filter: sepia(20%) contrast(1.1) brightness(0.9);
+    transition: filter 0.5s ease;
+}
+
+.map-container:hover {
+    filter: none;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 3.5rem;
+    }
+}
+
+/* --- FAQ ACCORDEON --- */
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details[open] summary span {
+    transform: rotate(45deg);
+}
+
+summary span {
+    transition: transform 0.3s ease;
+}

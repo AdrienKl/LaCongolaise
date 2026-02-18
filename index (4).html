@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Congolaise | Gastronomie Africaine à Blois</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #C5A059; --dark: #121212; }
+        body { font-family: 'Inter', sans-serif; background-color: #fcfaf7; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        
+        .hero-video-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+        }
+        .parallax {
+            background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+        }
+        .menu-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .fade-in { animation: fadeIn 1.2s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-lg border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-bold tracking-tighter text-stone-900 leading-none">LA CONGOLAISE</span>
+                <span class="text-[10px] uppercase tracking-[0.3em] text-orange-600 font-bold">Authentic Cuisine</span>
+            </div>
+            <div class="hidden lg:flex space-x-10 text-sm font-semibold uppercase tracking-widest text-stone-600">
+                <a href="#accueil" class="hover:text-orange-600 transition">Accueil</a>
+                <a href="#menu" class="hover:text-orange-600 transition">La Carte</a>
+                <a href="#valeurs" class="hover:text-orange-600 transition">Nos Valeurs</a>
+                <a href="#avis" class="hover:text-orange-600 transition">Avis</a>
+                <a href="#contact" class="hover:text-orange-600 transition">Contact</a>
+            </div>
+            <a href="tel:0988458789" class="bg-stone-900 text-white px-8 py-3 rounded-full text-xs font-bold hover:bg-orange-600 transition duration-300">
+                RÉSERVER
+            </a>
+        </div>
+    </nav>
+
+    <section id="accueil" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80" class="w-full h-full object-cover" alt="Ambience">
+            <div class="absolute inset-0 hero-video-overlay"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-4 fade-in">
+            <div class="flex justify-center mb-6">
+                <span class="bg-orange-600/20 backdrop-blur-md border border-orange-500/50 text-orange-400 px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase">
+                    ⭐ Note Google : 4.9/5
+                </span>
+            </div>
+            <h1 class="text-6xl md:text-9xl font-bold mb-6">L'Art de la <br><span class="italic text-orange-500">Moambe</span></h1>
+            <p class="text-lg md:text-2xl max-w-2xl mx-auto font-light mb-10 text-stone-200">
+                Une immersion sensorielle au cœur de l'Afrique Centrale, située au 2 Rue Pierre de Ronsard, Blois.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#menu" class="bg-white text-stone-900 px-10 py-4 rounded-full font-bold hover:bg-orange-500 hover:text-white transition-all">Consulter la Carte</a>
+                <a href="#contact" class="bg-transparent border border-white/30 backdrop-blur-sm px-10 py-4 rounded-full font-bold hover:bg-white/10 transition-all">Nous Trouver</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="valeurs" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <div class="text-orange-600 text-4xl font-serif italic">01.</div>
+                <h3 class="text-2xl font-bold">Produits Frais</h3>
+                <p class="text-stone-500 leading-relaxed">Nous sélectionnons quotidiennement nos légumes et épices pour garantir le goût originel du Saka-Saka et du Pondou.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="text-orange-600 text-4xl font-serif italic">02.</div>
+                <h3 class="text-2xl font-bold">Tradition Kinshasa</h3>
+                <p class="text-stone-500 leading-relaxed">Nos recettes sont héritées des mères de famille congolaises. Le Poulet Mayo est préparé exactement comme au pays.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="text-orange-600 text-4xl font-serif italic">03.</div>
+                <h3 class="text-2xl font-bold">Ambiance Chaleureuse</h3>
+                <p class="text-stone-500 leading-relaxed">Plus qu'un repas, nous offrons une hospitalité (Ndule) unique à Blois dans un cadre moderne et feutré.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 bg-stone-50 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-bold mb-4">Notre Carte Signature</h2>
+                <p class="text-stone-400 uppercase tracking-widest text-sm font-semibold underline decoration-orange-500 underline-offset-8">Des plats faits avec amour</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-x-16 gap-y-12">
+                <div class="space-y-8">
+                    <h4 class="text-xs font-black uppercase tracking-[0.4em] text-orange-800 mb-8 border-b border-orange-200 pb-2">Les Incontournables</h4>
+                    <div class="group cursor-pointer">
+                        <div class="flex justify-between items-end mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-orange-600 transition">Poulet Mayo (Spécialité)</h3>
+                            <span class="text-stone-400 font-serif italic text-sm">Best-seller</span>
+                        </div>
+                        <p class="text-sm text-stone-500 italic">Poulet braisé, oignons, poivrons, sauce mayonnaise secrète "Kinois".</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="flex justify-between items-end mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-orange-600 transition">Pondou / Saka-Saka</h3>
+                        </div>
+                        <p class="text-sm text-stone-500 italic">Feuilles de manioc mijotées avec aubergines et poisson fumé (optionnel).</p>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <h4 class="text-xs font-black uppercase tracking-[0.4em] text-orange-800 mb-8 border-b border-orange-200 pb-2">Côté Braise</h4>
+                    <div class="group cursor-pointer">
+                        <div class="flex justify-between items-end mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-orange-600 transition">Tilapia Entier Braisé</h3>
+                        </div>
+                        <p class="text-sm text-stone-500 italic">Poisson frais mariné aux aromates de la forêt équatoriale.</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="flex justify-between items-end mb-2">
+                            <h3 class="text-xl font-bold group-hover:text-orange-600 transition">Kamundele (Bœuf)</h3>
+                        </div>
+                        <p class="text-sm text-stone-500 italic">Brochettes de bœuf grillées, servies avec piment maison et oignons.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="avis" class="py-24 bg-stone-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <h2 class="text-5xl font-bold">Ce que nos <br><span class="text-orange-500 italic">clients disent</span></h2>
+                <div class="text-orange-400 font-bold">4.9/5 sur +100 avis Google</div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 italic">
+                    <p class="mb-6 text-stone-300">"Le meilleur Poulet Mayo de toute la région Centre ! L'accueil est incroyable, on se sent comme à Kinshasa."</p>
+                    <span class="font-bold text-white">— Jean-Pierre D.</span>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 italic">
+                    <p class="mb-6 text-stone-300">"Le Saka-Saka est divin. Un goût authentique, des portions généreuses. Je recommande les yeux fermés."</p>
+                    <span class="font-bold text-white">— Sarah M.</span>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 italic">
+                    <p class="mb-6 text-stone-300">"Restaurant très propre, déco soignée et saveurs au rendez-vous. Le Tilapia est parfaitement grillé."</p>
+                    <span class="font-bold text-white">— Marc L.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center underline decoration-orange-500">Questions Fréquentes</h2>
+            <div class="space-y-6">
+                <details class="group border-b border-stone-100 pb-4">
+                    <summary class="list-none cursor-pointer flex justify-between font-bold text-lg">
+                        Prenez-vous des réservations pour les groupes ?
+                        <span class="text-orange-600">+</span>
+                    </summary>
+                    <p class="mt-4 text-stone-500">Oui, nous accueillons les groupes pour anniversaires et événements. Appelez-nous au moins 48h à l'avance.</p>
+                </details>
+                <details class="group border-b border-stone-100 pb-4">
+                    <summary class="list-none cursor-pointer flex justify-between font-bold text-lg">
+                        Proposez-vous la livraison ?
+                        <span class="text-orange-600">+</span>
+                    </summary>
+                    <p class="mt-4 text-stone-500">Nous proposons la vente à emporter en direct et la livraison via nos partenaires habituels.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-stone-50">
+        <div class="grid lg:grid-cols-2">
+            <div class="p-12 md:p-24 space-y-10">
+                <h2 class="text-5xl font-bold">Contactez-nous</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="font-bold uppercase tracking-widest text-xs text-orange-600 mb-2">Adresse</h4>
+                        <p class="text-xl font-medium">2 Rue Pierre de Ronsard, 41000 Blois</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold uppercase tracking-widest text-xs text-orange-600 mb-2">Téléphone</h4>
+                        <a href="tel:0988458789" class="text-3xl font-bold hover:text-orange-600 transition">09 88 45 87 89</a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 pt-4 border-t border-stone-200">
+                        <div>
+                            <h4 class="font-bold text-sm">Lundi - Mercredi</h4>
+                            <p class="text-stone-500">17h30 - 22h00</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm">Jeudi - Dimanche</h4>
+                            <p class="text-stone-500 italic">Midi & Soir</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="bg-stone-200 p-4 rounded-full hover:bg-orange-600 hover:text-white transition">Instagram</a>
+                    <a href="#" class="bg-stone-200 p-4 rounded-full hover:bg-orange-600 hover:text-white transition">Facebook</a>
+                </div>
+            </div>
+            <div class="h-[400px] lg:h-auto min-h-[500px]">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2685.223456789!2d1.325!3d47.588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e4ad!2s2%20Rue%20Pierre%20de%20Ronsard%2C%2041000%20Blois!5e0!3m2!1sfr!2sfr!4v1234567890" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-500 py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:row justify-between items-center gap-6">
+            <p>© 2026 LA CONGOLAISE BLOIS - Fait avec passion.</p>
+            <div class="flex gap-8 text-xs uppercase tracking-tighter">
+                <a href="#" class="hover:text-white">Mentions Légales</a>
+                <a href="#" class="hover:text-white">Politique de Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
